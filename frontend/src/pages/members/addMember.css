@@ -1,0 +1,65 @@
+.member-page {
+    padding: 20px;
+}
+
+.member-card {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 16px !important;
+    /* background-color: var(--card-bg) !important; */
+
+}
+
+.page-title {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    margin: 0;
+}
+
+.member-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.close-button {
+    padding: 6px;
+}
+
+.section-title {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    margin-top: 30px !important;
+    margin-bottom: 15px !important;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.action-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .member-page {
+        padding: 10px;
+    }
+
+    .member-card {
+        padding: 15px;
+    }
+
+    .action-container {
+        flex-direction: column;
+    }
+
+    .action-container button {
+        width: 100%;
+    }
+}

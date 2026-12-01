@@ -1,0 +1,23 @@
+@import "./assets/styles/theme.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-color);
+}
+
+#root {
+  overflow-x: hidden;
+}

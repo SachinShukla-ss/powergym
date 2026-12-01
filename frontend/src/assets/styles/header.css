@@ -1,0 +1,89 @@
+.header {
+    background: var(--header-bg) !important;
+    backdrop-filter: blur(8px);
+    color: var(--text-primary) !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05) !important;
+}
+
+.header-toolbar {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-menu-btn {
+    color: var(--text-primary) !important;
+    background: #f8fafc !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-radius: var(--radius-sm) !important;
+}
+
+.header-menu-btn:hover {
+    background: var(--primary-soft) !important;
+    color: var(--primary-color) !important;
+}
+
+.header-search {
+    flex: 1;
+    background: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 6px 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-search:focus-within {
+    background: #ffffff;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px var(--primary-ring, rgba(37, 99, 235, 0.16));
+}
+
+.add-member-btn {
+    text-transform: none !important;
+    border-radius: var(--radius-sm) !important;
+    font-weight: 600 !important;
+    color: var(--primary-contrast, #ffffff) !important;
+    background: var(--primary-color) !important;
+    box-shadow: 0 2px 6px var(--primary-ring, rgba(37, 99, 235, 0.25)) !important;
+}
+
+.add-member-btn:hover {
+    background: var(--primary-hover) !important;
+}
+
+.notification-btn {
+    color: var(--text-secondary) !important;
+}
+
+.notification-btn:hover {
+    color: var(--error-color) !important;
+    background: #fef2f2 !important;
+}
+
+.header-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .header-toolbar {
+        gap: 8px;
+    }
+
+    .header-search {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .add-member-btn {
+        display: none !important;
+    }
+
+    .header-logo {
+        width: 32px;
+        height: 32px;
+    }
+}
